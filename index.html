@@ -576,11 +576,11 @@
       <div class="stat-label">GPA / 10</div>
     </div>
     <div class="stat">
-      <div class="stat-num">7+</div>
+      <div class="stat-num">8+</div>
       <div class="stat-label">CERTIFICATIONS</div>
     </div>
     <div class="stat">
-      <div class="stat-num">4+</div>
+      <div class="stat-num">6+</div>
       <div class="stat-label">LIVE PROJECTS</div>
     </div>
   </div>
@@ -662,12 +662,14 @@
       <div class="skill-group-title">Programming</div>
       <div class="skill-tags">
         <span class="tag">Python</span>
-        <span class="tag">Scapy</span>
-        <span class="tag">Selenium</span>
-        <span class="tag">Bash / Shell</span>
-        <span class="tag">MySQL</span>
-        <span class="tag">REST APIs</span>
-        <span class="tag">HTML / CSS / JS</span>
+          <span class="tag">JavaScript (ES6+)</span>
+          <span class="tag">Scapy</span>
+          <span class="tag">Selenium</span>
+          <span class="tag">Bash / Shell</span>
+          <span class="tag">MySQL</span>
+          <span class="tag">REST APIs</span>
+          <span class="tag">OAuth 2.0</span>
+          <span class="tag">HTML / CSS / JS</span>
       </div>
     </div>
     <div class="skill-group">
@@ -761,13 +763,47 @@
   </div>
   <div class="projects-grid">
 
-    <!-- PacketLens — featured -->
+    <!-- TokenGuard — featured -->
     <div class="project-card featured">
       <div>
-        <div class="project-label">★ FEATURED PROJECT</div>
+        <div class="project-label">★ FEATURED PROJECT · JUN 2026 – PRESENT</div>
+        <div class="project-title">TokenGuard — Manifest V3 Session Integrity Engine</div>
+        <p class="project-desc">
+          Production-grade browser extension focused on mitigating Adversary-in-the-Middle (AiTM) phishing and token theft. Built natively on Chromium's Manifest V3 architecture using non-blocking asynchronous background service workers to analyze live browser data streams without degrading page performance. Features a real-time OAuth Scope Analyzer that intercepts and flags elevated admin permission requests (e.g., mail.read, Directory.ReadWrite.All) targeting Microsoft Entra ID and Google, plus a Session Token Guard that monitors high-value session cookies for unauthorized mutations.
+        </p>
+        <div class="project-stack">
+          <span class="stack-tag">Chrome Extensions</span>
+          <span class="stack-tag">JavaScript (ES6+)</span>
+          <span class="stack-tag">Manifest V3</span>
+          <span class="stack-tag">OAuth 2.0</span>
+          <span class="stack-tag">Web App Security</span>
+          <span class="stack-tag">Async Programming</span>
+          <span class="stack-tag">chrome.storage API</span>
+        </div>
+      </div>
+      <div class="project-visual">
+        <div class="terminal-line"><span class="terminal-prompt">►</span><span class="terminal-cmd terminal-success"> TokenGuard v1.0 — Active</span></div>
+        <div style="margin: 0.8rem 0; border-top: 1px solid rgba(0,229,195,0.15);"></div>
+        <div class="terminal-line"><span class="terminal-prompt"> </span><span class="terminal-out">OAuth Scope Analyzer  ● RUNNING</span></div>
+        <div class="terminal-line"><span class="terminal-prompt"> </span><span class="terminal-out">Session Token Guard   ● RUNNING</span></div>
+        <div style="margin: 0.5rem 0;"></div>
+        <div class="terminal-line"><span class="terminal-prompt">⚠</span><span class="terminal-danger"> ELEVATED SCOPE DETECTED</span></div>
+        <div class="terminal-line"><span class="terminal-prompt"> </span><span class="terminal-out">  Provider: Microsoft Entra ID</span></div>
+        <div class="terminal-line"><span class="terminal-prompt"> </span><span class="terminal-out">  Scope: Directory.ReadWrite.All</span></div>
+        <div style="margin: 0.5rem 0;"></div>
+        <div class="terminal-line"><span class="terminal-prompt">⚠</span><span class="terminal-danger"> COOKIE MUTATION: session_token</span></div>
+        <div class="terminal-line"><span class="terminal-prompt"> </span><span class="terminal-out">  Flag: Secure attr removed</span></div>
+        <div class="terminal-line"><span class="terminal-prompt"> </span><span class="terminal-out">  Action: Alert dispatched</span></div>
+      </div>
+    </div>
+
+    <!-- PacketLens -->
+    <div class="project-card featured" style="margin-top: 0;">
+      <div>
+        <div class="project-label">★ FEATURED PROJECT · JUN 2026 – PRESENT</div>
         <div class="project-title">PacketLens — Live Network Traffic Analyzer</div>
         <p class="project-desc">
-          Built entirely from scratch on Kali Linux. PacketLens sniffs live traffic on any network interface and renders a real-time terminal dashboard updated every second. Features automatic threat detection: port scan alerts when a single IP hits 15+ unique ports, and ARP spoofing detection by tracking MAC address changes live.
+          Built entirely from scratch on Kali Linux for real penetration testing scenarios. PacketLens sniffs live traffic on any network interface and renders a real-time terminal dashboard updated every second. Protocol breakdown across TCP, UDP, ICMP, ARP, DNS and HTTP. Automatic threat detection: port scan alerts when a single IP hits 15+ unique ports, ARP spoofing detection via live MAC address tracking. Top talkers view, BPF filter support, and full session export to JSON or CSV.
         </p>
         <div class="project-stack">
           <span class="stack-tag">Python</span>
@@ -847,6 +883,7 @@
     <div class="section-line"></div>
   </div>
   <div class="certs-grid">
+    <div class="cert-card"><div class="cert-icon">🧠</div><div><div class="cert-name">Certified LLM Security Professional (CLLMSP)</div><div class="cert-meta">RED TEAM LEADERS · JUN 2026</div></div></div>
     <div class="cert-card"><div class="cert-icon">🔐</div><div><div class="cert-name">Ethical Hacker</div><div class="cert-meta">CISCO · 2025</div></div></div>
     <div class="cert-card"><div class="cert-icon">🛡</div><div><div class="cert-name">Junior Cybersecurity Analyst Career Path</div><div class="cert-meta">CISCO · 2026</div></div></div>
     <div class="cert-card"><div class="cert-icon">🌐</div><div><div class="cert-name">Networking Basics</div><div class="cert-meta">CISCO · 2025</div></div></div>
